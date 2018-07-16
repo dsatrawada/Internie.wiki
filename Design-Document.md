@@ -20,7 +20,7 @@ A user opens the app... [complete this thought]
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
 ​
-# Daily Milestone
+# Daily Milestones
 ## Tuesday - Started Coding
 [List of tasks needed to be complete]
 - task 1
