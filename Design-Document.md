@@ -10,16 +10,43 @@ A user looking for an internship opens the app, creates a profile, and finds mat
 # Technical
 ## Models
 * Intern
- * hi
+  * name: String
+  * age: Int
+  * email: String
+  * phone: String
+  * address: String
+  * city: String
+  * state: String
+  * zipcode: String
+  * skills: [String: bool]
+  * resume: String
+  * links: String
+* Employer
+  * name: String
+  * email: String
+  * phone: String
+  * address: String
+  * city: String
+  * state: String
+  * zipcode: String
+  * website: String
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
+* InternInterestStar is a subclass of UIButton
 ​
 ## Controllers
-[What controllers will we need? What will they do?]
+* LaunchViewController
+* InternRegistrationViewController
+* EmployerRegistrationViewController
+* InternMainViewController
+  * InternJobPostViewController
+* EmployerMainViewController
+  * CreateJobPostViewController
+  * JobPostInternMatchesViewController
+    * InternProfileViewController
 ​
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
+* Firebase
 ​
 # Daily Milestones
 ## Tuesday - Started Coding
