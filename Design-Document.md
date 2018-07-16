@@ -1,15 +1,16 @@
 # Internie
-[1-2 sentence description of the app]
+This app matches potential interns to software companies who are looking to fill internship positions.
 ​
 ## Audience
-[Who cares/uses it? why?]
+Students looking for opportunities to gain experience in software fields. Employers seeking skilled software engineer interns.
 ​
 ## Experience
-A user opens the app... [complete this thought]
-​
+A user looking for an internship opens the app, creates a profile, and finds matches with companies who are interested in them. A user looking for interns opens the app, creates a company profile, writes posts about available internship positions at the company, and is matched with interns with the required skills for the job.
+
 # Technical
 ## Models
-[What data are we dealing with? What classes will we create for that data?]
+* Intern
+* * hi
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
