@@ -10,7 +10,7 @@ A user looking for an internship opens the app, creates a profile, and finds mat
 # Technical
 ## Models
 * Intern
-* * hi
+ * hi
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
