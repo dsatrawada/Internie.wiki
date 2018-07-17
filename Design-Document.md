@@ -19,7 +19,7 @@ A user looking for an internship opens the app, creates a profile, and finds mat
   * state: String
   * zipcode: String
   * skills: [String: bool]
-  * resume: String
+  * projects: String
   * links: String
 * Employer
   * name: String
