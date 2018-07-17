@@ -51,22 +51,24 @@ A user looking for an internship opens the app, creates a profile, and finds mat
 # Daily Milestones
 ## Tuesday - Started Coding
 [List of tasks needed to be complete]
-- task 1
-- task 2
-- task 3
-- [...]
+- Firebase
+- Launch Page (UI and Code)
+- Registration for Interns (UI)
+- Registration for Employers (UI)
 
 ## Wednesday - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
-- task 3
-- [...]
+- Employer Home Page (UI)
+- Create Job Post Page (UI)
+- Job Post Intern Matches Page (UI)
+- Registration for Interns (Code)
+- Registration for Employers (Code)
 ​
 ## Thursday - Finish Features
 [List of tasks to complete the implementation of features]
-- task 1
-- task 2
+- Intern Home Page (UI)
+- Job Post Description Page (UI)
+- Intern Profile Page (UI)
 - task 3
 - [...]
 ​
