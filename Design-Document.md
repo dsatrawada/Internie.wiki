@@ -11,12 +11,9 @@ A user looking for an internship opens the app, creates a profile, and finds mat
 ## Models
 * Intern
   * name: String
-  * age: Int
+  * over18: bool
   * email: String
   * phone: String
-  * address: String
-  * city: String
-  * state: String
   * zipcode: String
   * skills: [String: bool]
   * projects: String
