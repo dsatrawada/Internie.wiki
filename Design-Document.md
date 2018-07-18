@@ -49,7 +49,7 @@ A user looking for an internship opens the app, creates a profile, and finds mat
 ## Tuesday - Started Coding
 [List of tasks needed to be complete]
 - Firebase
-- Launch Page (UI and Code)
+- Launch Page (UI)
 - Registration for Interns (UI)
 - Registration for Employers (UI)
 
@@ -58,16 +58,17 @@ A user looking for an internship opens the app, creates a profile, and finds mat
 - Employer Home Page (UI)
 - Create Job Post Page (UI)
 - Job Post Intern Matches Page (UI)
-- Registration for Interns (Code)
-- Registration for Employers (Code)
-​
-## Thursday - Finish Features
-[List of tasks to complete the implementation of features]
 - Intern Home Page (UI)
 - Job Post Description Page (UI)
 - Intern Profile Page (UI)
-- task 3
-- [...]
+​
+## Thursday - Finish Features
+[List of tasks to complete the implementation of features]
+- Launch Page (Code)
+- Registration for Interns (Code)
+- Registration for Employers (Code)
+- Intern (Code)
+- Employer (Code)
 ​
 ## Friday - Polish
 [List of tasks needed to polish and ship to the app store]
