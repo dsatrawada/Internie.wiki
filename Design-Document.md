@@ -35,11 +35,11 @@ A user looking for an internship opens the app, creates a profile, and finds mat
 * LaunchViewController
 * InternRegistrationViewController
 * EmployerRegistrationViewController
-* InternMainViewController
-  * InternJobPostViewController
-* EmployerMainViewController
+* InternHomePageController
+  * JobPostViewController
+* EmployerHomePageController
   * CreateJobPostViewController
-  * JobPostInternMatchesViewController
+  * InternMatchesViewController
     * InternProfileViewController
 ​
 ## Other
