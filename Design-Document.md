@@ -72,7 +72,4 @@ A user looking for an internship opens the app, creates a profile, and finds mat
 ​
 ## Friday - Polish
 [List of tasks needed to polish and ship to the app store]
-- task 1
-- task 2
-- task 3
-- [...]
+- Polishing!
